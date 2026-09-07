@@ -11,8 +11,8 @@ Kotlin Multiplatform · React Native · Next.js
 Kotlin Multiplatform across Android and iOS, with a Firebase backend handling authentication, the Firestore data model and real-time ride state. Separate passenger and driver apps.
 Live on the App Store and [Google Play](https://play.google.com/store/apps/details?id=com.kibride.passenger.android).
 
-**[Automech](https://automateonline.app)** — mechanic marketplace, live in six countries
-Cyprus, Greece, Estonia, Latvia, Lithuania and Germany. I built the frontend and UI/UX: the responsive product site and the interfaces for the consumer and mechanic apps. React, Next.js, Tailwind.
+**[Automech](https://auto-mate-landing.vercel.app)** — mechanic marketplace, live in six countries
+Cyprus, Greece, Estonia, Latvia, Lithuania and Germany. I built the landing page and designed the interfaces for the consumer and mechanic apps. React, Next.js, Tailwind.
 [Google Play](https://play.google.com/store/apps/details?id=app.automateonline.user)
 
 **[Vibe Quest](https://vibequest-ten.vercel.app)** — my own product
