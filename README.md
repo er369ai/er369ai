@@ -1,7 +1,11 @@
 # Erfan Boostan
 
-Mobile and frontend developer in Nicosia, Cyprus.
-Kotlin Multiplatform · React Native · Next.js
+AI Product Engineer in Nicosia, Cyprus.
+I ship products — mobile, web, and the automation around them.
+
+Two apps live on the App Store and Google Play. I build with Kotlin Multiplatform, React and
+Next.js, and I use AI tooling to move faster and to automate the operational work a product
+drags behind it. **Open to remote work and to relocation.**
 
 ---
 
@@ -20,11 +24,44 @@ A real-world meetup and skill-swap platform for Cyprus. Next.js, TypeScript.
 
 ---
 
+### Built and running
+
+**Lead-generation and outreach automation** — the sales pipeline behind my own
+web-development business, in daily use.
+
+Scrapes public property and vehicle directories, validates the contacts, and reconciles
+duplicates across sources using phone normalisation and Turkish-aware name matching — 403
+agencies parsed down to 363 leads, ranked by how much inventory each firm carries, so the
+businesses that feel the problem most get contacted first. A scheduler caps daily sends,
+rotates message wording, and tracks every conversation with follow-up rules.
+
+Built AI-first, then read, tested and corrected. Most of what it does well came from fixing
+what it first got wrong — the dedupe key, the rate limit, the Turkish character handling.
+
+**Working demos, built to sell the thing they demonstrate**
+
+- **[Car gallery](https://er369ai.github.io/galeri/)** — filterable stock list with an admin
+  panel where marking a car sold removes it from the site in one tap.
+- **[Estate listings](https://er369ai.github.io/emlak/)** — same idea for property, bilingual
+  Turkish/English.
+
+Both work offline on a phone, because they get shown to people in their own shop.
+
+---
+
 ### Stack
 
 Kotlin / Kotlin Multiplatform · TypeScript · React · Next.js · Expo / React Native
 Firebase · Tailwind · Python · C#
 
+**AI and automation** — LLM-assisted development · prompt design · workflow automation ·
+web scraping and data extraction · browser automation · LLM APIs in production
+
+### Open to
+
+AI Product Engineer · AI Automation / Solutions · AI Prototyping · Technical Product
+Remote, or relocation.
+
 ### Contact
 
-erfan.boostan@gmail.com
+erfan.boostan@gmail.com · [Portfolio and CV](https://er369ai.github.io)
