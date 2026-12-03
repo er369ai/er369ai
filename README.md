@@ -2,10 +2,29 @@
 
 AI Product Engineer in Nicosia, Cyprus.
 I ship products — mobile, web, and the automation around them.
+My own AI product, **[Team Memory](https://www.teammemory.online)**, is live.
 
 Two apps live on the App Store and Google Play. I build with Kotlin Multiplatform, React and
 Next.js, and I use AI tooling to move faster and to automate the operational work a product
 drags behind it. **Open to remote work and to relocation.**
+
+---
+
+### My own product
+
+**[Team Memory](https://www.teammemory.online)**: AI that remembers what your team agreed.
+Live since October 2026, early stage.
+
+Connect a team's group chats (Telegram, Slack, Discord, or a WhatsApp chat export). Team Memory finds the
+decisions, promises, ideas and open questions, links each one to the message it came from, and reminds the
+right person before it's forgotten. With **Plans**, you say who does what by when; Claude writes the
+messages, you approve them, and it follows up until every task is done. It also works inside the Claude app
+as a connector.
+
+Next.js on Vercel · Supabase (Postgres + edge functions) · Claude API · 401 automated tests (Vitest)
+
+Built by directing AI coding tools: I plan each feature, test it, and fix what breaks. The source is
+private; I'm happy to walk through it on a call.
 
 ---
 
@@ -52,7 +71,7 @@ Both work offline on a phone, because they get shown to people in their own shop
 ### Stack
 
 Kotlin / Kotlin Multiplatform · TypeScript · React · Next.js · Expo / React Native
-Firebase · Tailwind · Python · C#
+Firebase · Supabase · Tailwind · Python · C#
 
 **AI and automation** — LLM-assisted development · prompt design · workflow automation ·
 web scraping and data extraction · browser automation · LLM APIs in production
