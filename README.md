@@ -45,8 +45,8 @@ A real-world meetup and skill-swap platform for Cyprus. Next.js, TypeScript.
 
 ### Built and running
 
-**Lead-generation and outreach automation** — the sales pipeline behind my own
-web-development business, in daily use.
+**Lead-generation and outreach automation** — the sales pipeline I built for my own
+web-development business and ran daily from September to November 2026.
 
 Scrapes public property and vehicle directories, validates the contacts, and reconciles
 duplicates across sources using phone normalisation and Turkish-aware name matching — 403
